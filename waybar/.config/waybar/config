@@ -9,7 +9,7 @@
     "temperature",
     "memory",
     "cpu",
-    "niri/window"
+    "custom/gpu-usage",
   ],
 
   "modules-center": ["clock",
@@ -17,6 +17,7 @@
     ],
 
   "modules-right": [
+    "niri/window",
     "custom/pomodoro",
     "bluetooth",
     "network",
@@ -125,6 +126,17 @@
     "format": "  {icon0}{icon1}{icon2}{icon3} {usage:>2}%",
     "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
     "on-click": "ghostty -e btop"
+  },
+
+  "custom/gpu-usage": {
+
+   "format": "󰢮 {text}",
+   // "format": "{icon}  {text}",
+   // "format-icon": "󰢮",
+    "exec": "~/.config/waybar/scripts/gpu-widget.sh",
+    "return-type": "json",
+    "interval": 1,
+    "on-click": "ghostty -e nvtop"
   },
 
   "memory": {

@@ -74,8 +74,20 @@
 }
 
 /* Adjusting CPU to be right most*/
-#cpu {
+/*#cpu {*/
+/*    margin-right: 0px;*/
+/*    border-top-right-radius: 6px;*/
+/*    border-bottom-right-radius: 6px;*/
+/*}*/
+
+#custom-gpu-usage{
+    background-color: #1a1b26;
+    /* Consistent dark background */
+    padding-right: 10px; 
+    opacity: 0.6;
     margin-right: 0px;
+    margin-left: 0px;
+    margin: 5px 0px;
     border-top-right-radius: 6px;
     border-bottom-right-radius: 6px;
 }
@@ -143,6 +155,13 @@
     animation: urgentBlink 1s linear infinite alternate;
 }
 
+#custom-gpu-usage.warning {
+  color: #f9e2af;
+}
+
+#custom-gpu-usage.critical {
+  color: #f38ba8;
+}
 /* --- Center Module (Individual, Fully Rounded Block - With Simple Hover) --- */
 #clock {
     background-color: #1a1b26;
